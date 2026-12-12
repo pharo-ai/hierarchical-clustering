@@ -11,8 +11,8 @@ Class {
 		'linkageMethods',
 		'numbersOfClusters'
 	],
-	#category : 'AI-HierarchicalClustering-Tests',
-	#package : 'AI-HierarchicalClustering-Tests'
+	#category : 'AI-HierarchicalClustering-DataFrame-Tests',
+	#package : 'AI-HierarchicalClustering-DataFrame-Tests'
 }
 
 { #category : 'accessing' }

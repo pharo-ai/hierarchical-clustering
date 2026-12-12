@@ -1,1 +1,1 @@
-Package { #name : #BaselineOfAIHierarchicalClustering }
+Package { #name : 'BaselineOfAIHierarchicalClustering' }
