@@ -1,6 +1,6 @@
 Extension { #name : 'DataFrame' }
 
-{ #category : '*AI-HierarchicalClustering' }
+{ #category : '*AI-HierarchicalClustering-DataFrame' }
 DataFrame >> initializeDistanceSquareFor: anAIDistanceSquare [
 	" Initialize anAIDistanceSquare matrix using the receiver's contents "
 

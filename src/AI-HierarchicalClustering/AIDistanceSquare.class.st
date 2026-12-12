@@ -155,20 +155,6 @@ AIDistanceSquare >> initializeFrom: anObject [
 ]
 
 { #category : 'initialize-release' }
-AIDistanceSquare >> initializeFromDataFrame: aDataFrame [
-	" Private - Read items from aCollection and set the receiver's lower triangular items applying the distance formula between vectors in the data frame."
-
-	items := aDataFrame.
-	partialColumns doWithIndex: [ :vector :column | 
-		vector putWithIndex: [ : row |
-			self distanceBlock
-					value: ((aDataFrame at: column) values) asVector
-					value: ((aDataFrame at: row) values) asVector ] ]
-
-
-]
-
-{ #category : 'initialize-release' }
 AIDistanceSquare >> initializeFromNumbers: aCollection [
 	" Private - Assume aCollection to be 1D (flat) collection. Read items from it and set the receiver's lower triangular matrix "
 	

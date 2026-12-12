@@ -1,4 +1,7 @@
 {
 	'srcDirectory' : 'src',
-    'tags' : [ #pharo-ai ]
+	'tags' : [
+		#pharo-ai
+	]
+}
 }
